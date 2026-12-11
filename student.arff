@@ -1,0 +1,23 @@
+@relation student
+
+@attribute age {<30,30-40,>40}
+@attribute income {high,medium,low}
+@attribute student {no,yes}
+@attribute credit-rating {fair,excellent}
+@attribute buispc {no,yes}
+
+@data
+<30,high,no,fair,no
+<30,high,no,excellent,yes
+30-40,high,yes,fair,no
+>40,medium,yes,excellent,no
+>40,low,no,fair,yes
+30-40,low,yes,excellent,no
+<30,low,no,excellent,yes
+<30,medium,yes,fair,no
+>40,low,no,fair,no
+<30,medium,yes,excellent,no
+30-40,medium,yes,fair,yes
+>40,high,no,excellent,yes
+<30,high,no,fair,no
+
